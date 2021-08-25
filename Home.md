@@ -1,0 +1,1 @@
+Welcome to the Airborne-Laser-Scanning wiki! We should use this tool to document our thought processes and the greater abstract ideas behind the things we do. To some degree, this should function as a living users manual for our ALS systems, processing workflows, and development plan. 
